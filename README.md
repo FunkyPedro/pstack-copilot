@@ -26,7 +26,7 @@ Copilot reads skills from `.github/skills/` (project) and `~/.copilot/skills/` (
 **In one repository:**
 
 ```bash
-git clone https://github.com/<you>/pstack-copilot /tmp/pstack-copilot
+git clone https://github.com/FunkyPedro/pstack-copilot /tmp/pstack-copilot
 cp -R /tmp/pstack-copilot/.github/skills /tmp/pstack-copilot/.github/agents your-repo/.github/
 cp /tmp/pstack-copilot/.github/copilot-instructions.md your-repo/.github/   # or merge it into yours
 cp -R /tmp/pstack-copilot/docs your-repo/                                    # optional: the adapter also ships as a skill
