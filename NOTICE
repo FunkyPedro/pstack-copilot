@@ -1,0 +1,12 @@
+This repository adapts pstack, by Lauren Tan ("poteto"), for GitHub Copilot.
+
+Upstream: https://github.com/cursor/plugins/tree/main/pstack
+Upstream license: MIT, Copyright (c) 2026 Lauren Tan. The full text is in LICENSE.
+
+Everything under .github/skills/ (except pstack-copilot-adapter/SKILL.md) and the
+poteto-agent and comment-sicko files under .github/agents/ are copied or mechanically
+converted from upstream by scripts/sync-from-upstream.mjs. The conversion adds a pointer to the
+Copilot adapter, rewrites relative links, and drops frontmatter keys Copilot does not document.
+docs/harness/copilot.md, .github/copilot-instructions.md, .github/agents/pstack-readonly.agent.md,
+README.md, and scripts/ are new in this repository and are released under the same MIT license.
+This project is not affiliated with Cursor, GitHub, or Lauren Tan.
